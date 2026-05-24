@@ -22,7 +22,7 @@ const ODULLER = [
 export default function HesabimSayfasi() {
   const [telefon, setTelefon] = useState('')
   const [musteri, setMusteri] = useState<Musteri | null>(null)
-  const [pуанHareketleri, setPuanHareketleri] = useState<any[]>([])
+  const [puanHareketleri, setPuanHareketleri] = useState<any[]>([])
   const [kullanilanOdul, setKullanilanOdul] = useState<string | null>(null)
 
   async function musteriGetir() {
@@ -172,13 +172,13 @@ export default function HesabimSayfasi() {
         </div>
 
         {/* Puan geçmişi */}
-        {pуанHareketleri.length > 0 && (
+        {puanHareketleri.length > 0 && (
           <div className="card">
             <h3 className="font-semibold text-gray-800 mb-3 flex items-center gap-2">
               <Star size={18} className="text-amber-500" /> Puan Geçmişi
             </h3>
             <div className="space-y-2">
-              {pуанHareketleri.map(h => (
+              {puanHareketleri.map(h => (
                 <div key={h.id} className="flex items-center gap-3 py-2 border-b border-gray-50 last:border-0">
                   <div className={`w-8 h-8 rounded-full flex items-center justify-center text-xs font-bold ${
                     h.hareket === 'kazanildi' ? 'bg-green-100 text-green-700' : 'bg-amber-100 text-amber-700'
