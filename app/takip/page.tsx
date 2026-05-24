@@ -20,7 +20,7 @@ export default function TakipSayfasi() {
   const [telefon, setTelefon] = useState('')
   const [siparisler, setSiparisler] = useState<Siparis[]>([])
   const [yukleniyor, setYukleniyor] = useState(false)
-  const [aranди, setArandi] = useState(false)
+  const [arandi, setArandi] = useState(false)
 
   async function siparisleriGetir() {
     if (!telefon.trim()) return
